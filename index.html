@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa de América - División Política y Características Geográficas</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Barra superior con información general -->
+    <header class="info-header">
+        <div class="header-content">
+            <h1>América: Geografía y División Política</h1>
+            <div class="general-info">
+                <div class="info-group">
+                    <h3>Idiomas más hablados</h3>
+                    <ul>
+                        <li>1. Español</li>
+                        <li>2. Inglés</li>
+                        <li>3. Portugués</li>
+                    </ul>
+                </div>
+                <div class="info-group">
+                    <h3>Religiones más practicadas</h3>
+                    <ul>
+                        <li>1. Catolicismo</li>
+                        <li>2. Protestantismo</li>
+                        <li>3. Evangelicalismo</li>
+                    </ul>
+                </div>
+                <div class="info-group">
+                    <h3>País más grande</h3>
+                    <p><strong>Brasil</strong> - 8.5M km² (48% del continente)</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor del mapa -->
+    <main class="map-container">
+        <div id="map" class="map"></div>
+    </main>
+
+    <!-- Modal para detalles del país -->
+    <div id="countryModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Información del País</h2>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Instrucción flotante -->
+    <div class="instruction">
+        <p>Haz clic en un país para ver más información</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
